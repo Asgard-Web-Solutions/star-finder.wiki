@@ -1,4 +1,4 @@
 # Tools to Use
 * Laravel
 * Caching
-* Tailwind CSS
+* [Tailwind CSS](https://tailwindcss.com/)
