@@ -15,7 +15,7 @@
 </div>
 ```
 
-Available widths are in the range of w-1/2 w-1/3 w-1/4 w-1/5 w-1/6 w-1/12 and w-full
+Available widths are in the range of `w-1/2` `w-1/3` `w-1/4` `w-1/5` `w-1/6` `w-1/12` and `w-full`
 
 ## Forms
 * `<label for="name" class="form-label">Name</label>`
